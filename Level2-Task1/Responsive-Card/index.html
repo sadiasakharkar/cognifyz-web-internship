@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Card - Cognifyz Internship</title>
+    <!-- Bulma CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css"
+    />
+    <style>
+      body {
+        background-color: #f0f4f8;
+      }
+      .card {
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+      .card:hover {
+        transform: scale(1.03);
+      }
+    </style>
+  </head>
+  <body>
+    <section class="section">
+      <div class="container">
+        <h1 class="title has-text-centered">Cognifyz Team Member</h1>
+
+        <div class="card" style="max-width: 400px; margin: auto">
+          <div class="card-image">
+            <figure class="image is-4by3">
+              <img
+                src="https://img.freepik.com/premium-vector/avatar-profile-icon-flat-style-female-user-profile-vector-illustration-isolated-background-women-profile-sign-business-concept_157943-38866.jpg"
+                alt="Developer Profile Image"
+              />
+            </figure>
+          </div>
+          <div class="card-content">
+            <div class="media">
+              <div class="media-content has-text-centered">
+                <p class="title is-4">Sadia Sakharkar</p>
+                <p class="subtitle is-6">@cognifyz.intern</p>
+              </div>
+            </div>
+
+            <div class="content has-text-centered">
+              Passionate frontend developer intern at Cognifyz. Excited to learn
+              and grow in tech!
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

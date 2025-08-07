@@ -1,0 +1,39 @@
+/* Base styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.header,
+.footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 1rem;
+}
+
+.box {
+  background-color: #eee;
+  padding: 2rem;
+  margin: 1rem;
+  flex: 1;
+  text-align: center;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+  .main-content {
+    flex-direction: column;
+  }
+
+  .box {
+    margin: 0.5rem 0;
+  }
+}

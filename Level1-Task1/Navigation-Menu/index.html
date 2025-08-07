@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cognifyz Internship Showcase</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="images/cognifyz-logo.png" alt="Cognifyz Logo" />
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="mobile-menu">&#9776;</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Hi, I'm <span>Sadia Ansar Sakharkar</span></h1>
+        <h2>Web Development Intern @ Cognifyz Technologies</h2>
+        <p>
+          Building creative & professional websites as part of my internship
+          journey with Cognifyz. This project highlights my HTML & CSS skills
+          with modern design principles.
+        </p>
+      </div>
+      <div class="hero-img">
+        <img src="images/nature.jpg" alt="Nature Showcase" />
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <h2>My Internship Tasks</h2>
+      <div class="project-cards">
+        <div class="card">Simple Webpage</div>
+        <div class="card">Basic Contact Form</div>
+        <div class="card">Navigation Menu</div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="contact-section">
+      <div class="form-card">
+        <h2>Stay Connected</h2>
+        <p>
+          Want to know more about my Cognifyz Internship? Drop your email below.
+        </p>
+        <form>
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        © 2025 Cognifyz Technologies Internship Project | Designed by
+        <strong>Sadia Ansar Sakharkar</strong>
+      </p>
+    </footer>
+
+    <script>
+      const menu = document.getElementById("mobile-menu");
+      const navLinks = document.getElementById("navLinks");
+      menu.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+        menu.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
